@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>周易 · 六十四卦</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="title">周易</h1>
+      <div class="hexagram-header">
+        <span class="hexagram-number"></span>
+        <span class="hexagram-name"></span>
+      </div>
+      <div class="hexagram-selector">
+        <select class="gua-select"></select>
+        <span class="selector-divider">或</span>
+        <input type="number" class="gua-input" min="1" max="64" placeholder="1-64">
+      </div>
+      <div class="trigram-info">
+        <span class="upper-trigram"></span>
+        <span class="lower-trigram"></span>
+      </div>
+    </header>
+
+    <main>
+      <div class="hexagram-display"></div>
+    </main>
+
+    <footer>
+      <div class="gua-ci"></div>
+      <div class="yong-ci"></div>
+      <div class="pagination">
+        <button class="btn-prev" onclick="goToHexagram(-1)">← 上一卦</button>
+        <button class="btn-next" onclick="goToHexagram(1)">下一卦 →</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
